@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (all cleaned records),Net sales = 699180.00; records = 483,Net sales = 699180.00; records = 483,PASS,Evidence: KPI summary in Dashboard workbook; calculated from cleaned dataset.
+T02,Missing or empty input,Dashboard should show No data / zero totals for an empty dataset,"Empty dataset returns 0 net sales, 0 gross profit, 0% margin, 0% return rate, and No data date range",PASS,Evidence: documented empty-data calculation in Validation sheet.
+T03,Constraint violation (negative quantity test row),Invalid negative quantity should be flagged by validation rule,A synthetic test row with quantity=-1 is flagged; source data has 0 negative quantities,PASS,Evidence: constraint check summary; test row is synthetic and not added to source data.

@@ -1,0 +1,15 @@
+Evidence notes (screenshots should be captured from your own Excel view):
+1. Dashboard screenshot: open 03_Dashboard/Management_KPI_Dashboard.xlsx and capture Dashboard sheet.
+2. Validation screenshot: capture Validation sheet showing T01–T03 expected/observed results.
+3. Reconciliation screenshot: capture Reconciliation sheet. Task 02 figures are pending because no Task 02 file was supplied.
+
+Computed summary:
+Original rows: 525
+Exact duplicates removed: 25
+Invalid dates excluded: 10
+Missing unit_price rows excluded: 8
+Final cleaned rows: 483
+Net Sales: 699180.00
+Gross Profit: 244662.88
+Margin: 34.9928%
+Return Rate (record-based): 8.0745%
